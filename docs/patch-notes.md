@@ -1,3 +1,4 @@
 # patch notes
 - patch 6 — cesium jade — fractal forge
 - patch 7 — cesium jade — fractal forge
+- patch 8 — cesium jade — fractal forge
