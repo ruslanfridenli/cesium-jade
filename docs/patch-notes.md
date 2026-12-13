@@ -268,3 +268,4 @@
 - patch 79 — cesium jade — fractal forge
 - patch 80 — cesium jade — fractal forge
 - patch 81 — cesium jade — fractal forge
+- patch 82 — cesium jade — fractal forge
